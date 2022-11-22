@@ -14,6 +14,15 @@ Below, you can find the sequence diagrams for each team member
 
 ### Taner Giray Sönmez
 
+* Sequence Diagram for 'Send Register Key'
+
+![Send key page drawio](https://user-images.githubusercontent.com/104452252/203417996-eda8ad57-8a5d-4088-913c-19e5162c7b83.png)
+
+* Sequence Diagram for 'Submit Revenue & Expense & File'
+
+![Submit page drawio](https://user-images.githubusercontent.com/104452252/203418331-1c99d150-07b4-4cf2-b462-33137e5936a7.png)
+
+
 ### Egemen Aydın
 
 ### Ahmet Yavuz Lülecioğlu
