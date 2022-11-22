@@ -16,7 +16,7 @@ Below, you can find the sequence diagrams for each team member
 
 ### Taner Giray Sönmez
 
-* Sequence Diagram for 'Send Register Key'
+* Sequence Diagram for 'Send Registration Key'
 
 ![Send key page drawio](https://user-images.githubusercontent.com/104452252/203417996-eda8ad57-8a5d-4088-913c-19e5162c7b83.png)
 
