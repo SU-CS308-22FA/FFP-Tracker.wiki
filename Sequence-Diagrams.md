@@ -12,6 +12,8 @@ Below, you can find the sequence diagrams for each team member
 
 * Sequence Diagram for 'Add New Team'
 
+![addnewteam](https://user-images.githubusercontent.com/72891015/203419344-60f74b77-e85e-4f08-9439-cbc6f706570b.png)
+
 ### Taner Giray Sönmez
 
 * Sequence Diagram for 'Send Register Key'
