@@ -27,4 +27,21 @@ Below, you can find the sequence diagrams for each team member
 
 ### Egemen Aydın
 
+* Sequence Diagram for 'Alert team admins by email' Backlog#16
+
+![backlog16](https://user-images.githubusercontent.com/71037775/203445449-dc0a8b0e-d94f-4813-a9d4-124dc0a44ec4.png)
+
+* Sequence Diagram for 'Inform team admins by email from detailed team page' Backlog#9
+
+![backlog9](https://user-images.githubusercontent.com/71037775/203445451-ef09a8ab-c82d-474a-8c26-5cef8f64ccc1.png)
+
+* Sequence Diagram for 'Can view, delete and send new notifications' Backlog#7
+
+![backlog7](https://user-images.githubusercontent.com/71037775/203445453-eaf1db66-1afe-4654-89b8-cbe87fcbda5f.png)
+
+* Sequence Diagram for 'TFF admins get notified after Team Admin submits a file' Backlog#23
+
+![backlog23](https://user-images.githubusercontent.com/71037775/203445455-2c80a378-8b42-4226-9ffd-f06b3e1a5dd4.png)
+
+
 ### Ahmet Yavuz Lülecioğlu
